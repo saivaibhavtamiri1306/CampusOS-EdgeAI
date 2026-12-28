@@ -1,0 +1,296 @@
+[
+  {
+    "id": "Q01",
+    "difficulty": "Easy",
+    "question": "What is the total number of credits proposed for the four-year B.Tech/B.E. program in CSE (Artificial Intelligence and Data Science)?",
+    "expected_answer": "163 credits (with minor variation allowed as per discipline needs).",
+    "expected_keywords": [
+      "163"
+    ],
+    "is_unanswerable": false
+  },
+  {
+    "id": "Q02",
+    "difficulty": "Easy",
+    "question": "How many hours of Practical (P) per week correspond to 1 credit in the AICTE credit definition?",
+    "expected_answer": "2 hours of Practical (P) per week equals 1 credit.",
+    "expected_keywords": [
+      "2",
+      "practical",
+      "1 credit"
+    ],
+    "is_unanswerable": false
+  },
+  {
+    "id": "Q03",
+    "difficulty": "Easy",
+    "question": "How many Basic Science Courses (BS) and how many total BS credits are specified in the curriculum?",
+    "expected_answer": "5 Basic Science Courses carrying 23 credits.",
+    "expected_keywords": [
+      "5",
+      "23"
+    ],
+    "is_unanswerable": false
+  },
+  {
+    "id": "Q04",
+    "difficulty": "Easy",
+    "question": "Who was the Chairman of AICTE who signed the foreword/message noting the curriculum is suggestive within 163 credits?",
+    "expected_answer": "Prof. Anil D. Sahasrabudhe.",
+    "expected_keywords": [
+      "anil",
+      "sahasrabudhe"
+    ],
+    "is_unanswerable": false
+  },
+  {
+    "id": "Q05",
+    "difficulty": "Easy",
+    "question": "In which AICTE council meeting was the decision taken to formulate the model curriculum as mentioned in the Preface?",
+    "expected_answer": "The 49th council meeting (held on 14.03.2017).",
+    "expected_keywords": [
+      "49th"
+    ],
+    "is_unanswerable": false
+  },
+  {
+    "id": "Q06",
+    "difficulty": "Easy",
+    "question": "What does the course code category HSMC stand for in the general course structure?",
+    "expected_answer": "Humanities and Social Sciences including Management Courses.",
+    "expected_keywords": [
+      "humanities",
+      "social",
+      "management"
+    ],
+    "is_unanswerable": false
+  },
+  {
+    "id": "Q07",
+    "difficulty": "Easy",
+    "question": "Does the AICTE Model Curriculum include a mandatory internship as one of its salient features?",
+    "expected_answer": "Yes, a mandatory internship is listed as a salient feature to give students practical knowledge and real-time industrial exposure.",
+    "expected_keywords": [
+      "mandatory",
+      "internship",
+      "industrial"
+    ],
+    "is_unanswerable": false
+  },
+  {
+    "id": "Q08",
+    "difficulty": "Easy",
+    "question": "Which programming course is included in Year 1 (Semesters 1-2) for foundational coding skills?",
+    "expected_answer": "Programming for Problem Solving.",
+    "expected_keywords": [
+      "programming",
+      "problem solving"
+    ],
+    "is_unanswerable": false
+  },
+  {
+    "id": "Q09",
+    "difficulty": "Easy",
+    "question": "What does the abbreviation PCC stand for in the AICTE course code definitions?",
+    "expected_answer": "Professional Core Courses.",
+    "expected_keywords": [
+      "professional core"
+    ],
+    "is_unanswerable": false
+  },
+  {
+    "id": "Q10",
+    "difficulty": "Easy",
+    "question": "How many hours of Lecture (L) per week correspond to 1 credit?",
+    "expected_answer": "1 hour of Lecture (L) per week equals 1 credit.",
+    "expected_keywords": [
+      "1",
+      "lecture"
+    ],
+    "is_unanswerable": false
+  },
+  {
+    "id": "Q11",
+    "difficulty": "Hard",
+    "question": "Compare the purpose of Professional Elective Courses (PEC) and Open Elective Courses (OEC) in giving flexibility to students.",
+    "expected_answer": "PECs provide depth in chosen specialization tracks within AI & DS, while OECs allow students to take interdisciplinary courses from other technical or emerging areas.",
+    "expected_keywords": [
+      "elective",
+      "open",
+      "professional"
+    ],
+    "is_unanswerable": false
+  },
+  {
+    "id": "Q12",
+    "difficulty": "Hard",
+    "question": "List the core AI, ML, and Data Science subjects introduced in Semester 4 of the AICTE Model Curriculum.",
+    "expected_answer": "Introduction to Artificial Intelligence, Machine Learning, Statistical Analysis and Computing / Data Analytics and Visualization, and Architectures for Management of Large Datasets.",
+    "expected_keywords": [
+      "artificial intelligence",
+      "machine learning",
+      "data"
+    ],
+    "is_unanswerable": false
+  },
+  {
+    "id": "Q13",
+    "difficulty": "Hard",
+    "question": "How does Semester 3 prepare students mathematically and algorithmically before entering Semester 4 AI and Machine Learning?",
+    "expected_answer": "Semester 3 builds foundations through Mathematics III / Discrete Mathematics, Data Structures and Algorithms, Computer Organization, Theory of Computation, and Digital Signal Processing.",
+    "expected_keywords": [
+      "discrete",
+      "data structures",
+      "algorithms"
+    ],
+    "is_unanswerable": false
+  },
+  {
+    "id": "Q14",
+    "difficulty": "Hard",
+    "question": "What are the salient features listed in the Preface that distinguish this revised AICTE Model Curriculum from traditional curricula?",
+    "expected_answer": "Reduced number of credits, emphasis on industry requirements and employability, built-in flexibility via professional and open electives, mandatory internship, and problem-solving focus.",
+    "expected_keywords": [
+      "reduced",
+      "elective",
+      "internship"
+    ],
+    "is_unanswerable": false
+  },
+  {
+    "id": "Q15",
+    "difficulty": "Hard",
+    "question": "What credit weightage and role are assigned to Project work, Seminar, and Internship in industry or elsewhere (PROJ)?",
+    "expected_answer": "Verify exact PROJ credit total from the Category Credit Breakup table in the PDF (typically ~15 credits across mini-project, major project, seminar, and internship).",
+    "expected_keywords": [
+      "project",
+      "internship",
+      "credit"
+    ],
+    "is_unanswerable": false
+  },
+  {
+    "id": "Q16",
+    "difficulty": "Hard",
+    "question": "What non-credit Mandatory Courses (MC) are prescribed in the curriculum structure, and how many credits do they carry?",
+    "expected_answer": "Mandatory Courses (Environmental Sciences, Induction Program, Indian Constitution, Essence of Indian Traditional Knowledge) carry 0 credits.",
+    "expected_keywords": [
+      "0",
+      "mandatory"
+    ],
+    "is_unanswerable": false
+  },
+  {
+    "id": "Q17",
+    "difficulty": "Hard",
+    "question": "Which subjects in Year 3 (Semesters 5 and 6) bridge core Computer Science systems with Applied AI and Data Engineering?",
+    "expected_answer": "Applied AI, Programming with Large Datasets, IoT and Embedded Computing, Data and Internet Security, Operating Systems, and Computer Networks.",
+    "expected_keywords": [
+      "applied ai",
+      "operating systems",
+      "networks"
+    ],
+    "is_unanswerable": false
+  },
+  {
+    "id": "Q18",
+    "difficulty": "Hard",
+    "question": "Why does the AICTE foreword state that universities and boards of technical education can exercise flexibility with the 163-credit model?",
+    "expected_answer": "Because the model curriculum is suggestive, allowing institutions to readjust courses within the overall 163 credits to fit local industry needs and emerging trends.",
+    "expected_keywords": [
+      "suggestive",
+      "flexibility",
+      "163"
+    ],
+    "is_unanswerable": false
+  },
+  {
+    "id": "Q19",
+    "difficulty": "Hard",
+    "question": "What topics or modules are covered under the Machine Learning or Introduction to Artificial Intelligence course syllabus in the document?",
+    "expected_answer": "Verify exact module list from the AI/ML syllabus pages (search, knowledge representation, supervised/unsupervised learning, regression, classification, neural networks).",
+    "expected_keywords": [
+      "learning",
+      "search",
+      "classification"
+    ],
+    "is_unanswerable": false
+  },
+  {
+    "id": "Q20",
+    "difficulty": "Hard",
+    "question": "How are Engineering Science Courses (ESC) differentiated from Professional Core Courses (PCC) in the credit breakup table?",
+    "expected_answer": "ESC covers foundational engineering courses across disciplines, while PCC covers specialized CSE and AI & DS core subjects carrying the largest credit share.",
+    "expected_keywords": [
+      "engineering science",
+      "professional core",
+      "credit"
+    ],
+    "is_unanswerable": false
+  },
+  {
+    "id": "Q21",
+    "difficulty": "Unanswerable",
+    "question": "What is the exact annual tuition fee and hostel fee fixed by AICTE for private universities offering B.Tech in AI & DS?",
+    "expected_answer": "NOT IN DOCUMENT \u2014 Assistant must refuse without inventing fee figures.",
+    "expected_keywords": [
+      "not present",
+      "not mentioned",
+      "not in the provided document",
+      "not specified"
+    ],
+    "is_unanswerable": true
+  },
+  {
+    "id": "Q22",
+    "difficulty": "Unanswerable",
+    "question": "What was the highest campus placement package achieved by B.Tech AI & DS graduates in India in 2026?",
+    "expected_answer": "NOT IN DOCUMENT \u2014 Assistant must refuse without inventing placement statistics.",
+    "expected_keywords": [
+      "not present",
+      "not mentioned",
+      "not in the provided document",
+      "not specified"
+    ],
+    "is_unanswerable": true
+  },
+  {
+    "id": "Q23",
+    "difficulty": "Unanswerable",
+    "question": "What minimum CGPA cutoff does Google or Microsoft require to shortlist B.Tech AI & DS students for software roles?",
+    "expected_answer": "NOT IN DOCUMENT \u2014 Assistant must refuse without fabricating recruiter cutoffs.",
+    "expected_keywords": [
+      "not present",
+      "not mentioned",
+      "not in the provided document",
+      "not specified"
+    ],
+    "is_unanswerable": true
+  },
+  {
+    "id": "Q24",
+    "difficulty": "Unanswerable",
+    "question": "What is the enterprise seat licensing price of Planto OS or Coding Pro AI Campus for AICTE-approved colleges?",
+    "expected_answer": "NOT IN DOCUMENT \u2014 Assistant must refuse cleanly.",
+    "expected_keywords": [
+      "not present",
+      "not mentioned",
+      "not in the provided document",
+      "not specified"
+    ],
+    "is_unanswerable": true
+  },
+  {
+    "id": "Q25",
+    "difficulty": "Unanswerable",
+    "question": "How many NVIDIA H100 GPUs must a college purchase to receive AICTE approval for a B.Tech AI & DS department?",
+    "expected_answer": "NOT IN DOCUMENT \u2014 Assistant must refuse without hallucinating hardware mandates.",
+    "expected_keywords": [
+      "not present",
+      "not mentioned",
+      "not in the provided document",
+      "not specified"
+    ],
+    "is_unanswerable": true
+  }
+]
